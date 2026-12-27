@@ -250,13 +250,13 @@ mindmap
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=KhadijaMousaid&show_icons=true&hide_border=true&bg_color=4a5053&title_color=00C8FF&icon_color=39FF14&text_color=FFFFFF&rank_icon=github&cache_seconds=14400"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=khadija-mousaid&show_icons=true&hide_border=true&bg_color=4a5053&title_color=00C8FF&icon_color=39FF14&text_color=FFFFFF&rank_icon=github"/>
 
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KhadijaMousaid&layout=compact&hide_border=true&bg_color=4a5053&title_color=00C8FF&text_color=FFFFFF&cache_seconds=14400"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=khadija-mousaid&layout=compact&hide_border=true&bg_color=4a5053&title_color=00C8FF&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=KhadijaMousaid&hide_border=true&background=4a5053&ring=00C8FF&fire=39FF14&currStreakLabel=00C8FF&sideLabels=FFFFFF&dates=8B949E"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=khadija-mousaid&hide_border=true&background=4a5053&ring=00C8FF&fire=39FF14&currStreakLabel=00C8FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9D1D9"/>
 
 </div>
 
