@@ -276,11 +276,11 @@ connection=READY
 
 <div align="center">
 
-<a href="[https://github.com/KhadijaMousaid](https://github.com/khadija-mousaid)">
+<a href="https://github.com/khadija-mousaid">
 <img src="https://img.shields.io/badge/GitHub-KhadijaMousaid-0D1117?style=for-the-badge&logo=github&logoColor=00C8FF"/>
 </a>
 
-<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN/](https://www.linkedin.com/in/khadija-mousaid-1521ab286/)">
+<a href="https://www.linkedin.com/in/khadija-mousaid-1521ab286/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C8FF"/>
 </a>
 
