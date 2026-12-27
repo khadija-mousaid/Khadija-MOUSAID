@@ -250,9 +250,9 @@ mindmap
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=KhadijaMousaid&show_icons=true&hide_border=true&bg_color=4a5053&title_color=00C8FF&icon_color=39FF14&text_color=FFFFFF&rank_icon=github"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=KhadijaMousaid&show_icons=true&hide_border=true&bg_color=4a5053&title_color=00C8FF&icon_color=39FF14&text_color=FFFFFF&rank_icon=github&cache_seconds=14400"/>
 
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KhadijaMousaid&layout=compact&hide_border=true&bg_color=4a5053&title_color=00C8FF&text_color=FFFFFF"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KhadijaMousaid&layout=compact&hide_border=true&bg_color=4a5053&title_color=00C8FF&text_color=FFFFFF&cache_seconds=14400"/>
 
 <br/><br/>
 
